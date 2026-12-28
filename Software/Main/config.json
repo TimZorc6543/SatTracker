@@ -1,0 +1,32 @@
+{
+  "latitude": 46.3376,
+  "longitude": 13.5525,
+  "elevation": 454,
+  "ip": "192.168.4.1",
+  "port": 5000,
+  "ra_ppd": 2880,
+  "dec_ppd": 2880,
+  "ra_sign": -1,
+  "dec_sign": 1,
+  "ra_min": -10,
+  "ra_max": 10,
+  "dec_min": -10,
+  "dec_max": 10,
+  "rate": 6600,
+  "accel": 1500,
+  "declination": 0,
+  "imu_yaw_offset": 0,
+  "sensor_roll": 0,
+  "sensor_pitch": 0,
+  "sensor_yaw": 0,
+  "min_elevation": 10,
+  "hours": 24,
+  "max_age_hours": 48,
+  "verify_angle": 5,
+  "verify_tolerance": 3,
+  "return_home": false,
+  "watch": [
+    "25544"
+  ],
+  "nearest_count": 3
+}
